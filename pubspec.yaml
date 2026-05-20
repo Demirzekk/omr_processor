@@ -1,0 +1,13 @@
+name: omr_processor
+description: OMR (Optical Mark Recognition) processing models, reader, and engine core logic for exam scanning.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.11.5 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  opencv_dart: ^2.2.1+4
